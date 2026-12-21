@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Nemanja
 
-<!--
-**zyle47/zyle47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer. I build AI agents that run locally, real-time web apps and automation tools.
 
-Here are some ideas to get you started:
+### What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ZyleBot](https://github.com/zyle47/ZyleBot)**: local AI agent with tool calling, human-approved actions, voice and vision. It also has a DQN I trained to play Breakout.
+- **[django_chat](https://github.com/zyle47/django_chat)**: private, self-hosted real-time chat over Tor, with expiring messages.
+- **[news_reader](https://github.com/zyle47/news_reader)**: turns web articles into audio in Serbian, English and German.
+- **[dataDev-pub](https://github.com/zyle47/dataDev-pub)**: image annotation app in React and FastAPI.
+
+### Stack
+
+Python, Django, FastAPI, PyTorch, React, Docker, SQLite, WebSockets
+
+### Contact
+
+nemanja.zivkovic47@gmail.com
