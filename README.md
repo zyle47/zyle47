@@ -9,9 +9,13 @@ Python developer. I build AI agents that run locally, real-time web apps and aut
 - **[news_reader](https://github.com/zyle47/news_reader)**: turns web articles into audio in Serbian, English and German.
 - **[dataDev-pub](https://github.com/zyle47/dataDev-pub)**: image annotation app in React and FastAPI.
 
+### Before AI wrote code
+
+I was coding before AI could do it for you. The projects above are the recent ones. Behind them is a graveyard of older ones, mostly private or still on my hard drive, and five years in Linux. I use AI today too, but this isn't vibe coding. I want to know why something works, and even more why it doesn't.
+
 ### Stack
 
-Python, Django, FastAPI, PyTorch, React, Docker, SQLite, WebSockets
+Python, Django, FastAPI, PyTorch, React, Docker, Linux, SQLite, WebSockets
 
 ### Portfolio
 
