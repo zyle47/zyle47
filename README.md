@@ -11,7 +11,7 @@ Python developer. I build AI agents that run locally, real-time web apps and aut
 
 ### Before AI wrote code
 
-I was coding before AI could do it for you. The projects above are the recent ones. Behind them is a graveyard of older ones, mostly private or still on my hard drive, and five years in Linux. I use AI today too, but this isn't vibe coding. I want to know why something works, and even more why it doesn't.
+I was writing code before AI could do it for you, and I still write it by hand. Besides the projects above there is a whole graveyard of others, mostly private or still on my hard drive, and five years in Linux. I use AI too, but this isn't vibe coding. I want to know why something works, and even more why it doesn't.
 
 ### Stack
 
