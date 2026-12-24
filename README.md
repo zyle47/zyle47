@@ -13,6 +13,10 @@ Python developer. I build AI agents that run locally, real-time web apps and aut
 
 Python, Django, FastAPI, PyTorch, React, Docker, SQLite, WebSockets
 
+### Portfolio
+
+[nemanja-zivkovic.duckdns.org](https://nemanja-zivkovic.duckdns.org)
+
 ### Contact
 
 nemanja.zivkovic47@gmail.com
